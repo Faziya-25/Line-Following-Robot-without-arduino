@@ -33,7 +33,7 @@ The complete circuit diagram used in this project is shown below.
  ![Hardware Setup](assembled_robot.jpg)
 
 ## Documentation
- [Click here to view the complete project report (PDF)](Line following Robot-report.pdf)
+ [Click here to view the complete project report (PDF)](Line%20following%20Robot-report.pdf)
 
 ## Applications
 - Autonomous navigation systems
