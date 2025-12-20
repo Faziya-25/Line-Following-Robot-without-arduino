@@ -26,7 +26,7 @@ The comparator processes the sensor output and controls the motor driver accordi
 
 ## Circuit Diagram
 The complete circuit diagram used in this project is shown below.
-![Circuit Diagram](cir_dia.png)
+![Circuit Diagram](cir-dia.png)
 
 ## Hardware Implementation
  The hardware image of this project is shown below.
